@@ -15,6 +15,10 @@ Unraid Community Applications templates for a handful of self-built tools —
 [homelab-runbooks](https://github.com/louij2/homelab-runbooks) (a generic
 MkDocs Material docs-site template — bring your own docs repo).
 
+[PullLog](https://github.com/louij2/pulllog) checks car tuning datalogs (knock,
+lambda, fuel, boost) and feeds Grafana. It needs a PostgreSQL database first:
+the three SQL lines are in its README.
+
 Also a four-container [PatchMon](https://github.com/PatchMon/PatchMon) stack
 (Linux patch monitoring, no other CA template exists): `patchmon-database`,
 `patchmon-redis`, `patchmon-guacd` and `patchmon-server`. Create the network once
