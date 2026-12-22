@@ -16,7 +16,7 @@
   <Category>AI: Productivity:</Category>
   <WebUI>https://claude.ai/code</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/louij2/unraid-templates/master/templates/claude-code.xml</TemplateURL>
-  <Icon>https://claude.ai/images/claude_app_icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/louij2/unraid-templates/master/images/claude-code-icon.png</Icon>
   <ExtraParams>--memory=2g --cpus=2</ExtraParams>
   <PostArgs/>
   <CPUset/>
