@@ -15,6 +15,10 @@ Unraid Community Applications templates for a handful of self-built tools —
 [homelab-runbooks](https://github.com/louij2/homelab-runbooks) (a generic
 MkDocs Material docs-site template — bring your own docs repo).
 
+[Watch Party for Plex](https://github.com/louij2/watchparty-for-plex) is Watch Together for
+your own Plex server: one expiring link, synced play/pause/seek, host controls. It needs
+an HTTPS reverse proxy in front (a SWAG vhost is in its repo).
+
 [PullLog](https://github.com/louij2/pulllog) checks car tuning datalogs (knock,
 lambda, fuel, boost) and feeds Grafana. It needs a PostgreSQL database first:
 the three SQL lines are in its README.
